@@ -1,7 +1,7 @@
 {
- "file": "Finance-2.1.apk",
- "code": 12,
- "version": "2.1",
- "notes": "Tope de tu tarjeta y gastos fijos o variables",
- "sha256": "847c41ab47b7bbbf8171288f5265f69123981616cdf794cc252176340b2eff08"
+ "file": "Finance-2.2.apk",
+ "code": 13,
+ "version": "2.2",
+ "notes": "Cuánto puedes gastar, en qué se fue y por qué",
+ "sha256": "e1c007ad24ea1ee98719bfba1af6fd580db5a9272ce0f5dd5c9cc2101a00e04b"
 }
