@@ -1,7 +1,7 @@
 {
- "file": "Finance-2.2.apk",
- "code": 13,
- "version": "2.2",
- "notes": "Cuánto puedes gastar, en qué se fue y por qué",
- "sha256": "e1c007ad24ea1ee98719bfba1af6fd580db5a9272ce0f5dd5c9cc2101a00e04b"
+ "file": "Finance-2.3.apk",
+ "code": 14,
+ "version": "2.3",
+ "notes": "Las categorías se abren sin saltos",
+ "sha256": "875df62bccd1468034d1358af243cd1d5d5c84e4870a1c32f4c7fcaf7c0014a4"
 }
