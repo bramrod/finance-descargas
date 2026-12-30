@@ -1,6 +1,7 @@
 {
- "code": 4,
- "version": "1.3",
- "notes": "Ajustes ya no abre el teclado",
- "sha256": "3548be8572d0cee42ab38171ee536e1662b323ad42348c4ab814e263f65833b8"
+ "file": "Finance-1.4.apk",
+ "code": 5,
+ "version": "1.4",
+ "notes": "Desliza hacia abajo para recargar; también se refresca sola",
+ "sha256": "9fd4d972aa68e35e864ece6fb56a39e4cdc7d360569946f57ddb8e9d5dc75dc1"
 }
