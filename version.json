@@ -1,7 +1,7 @@
 {
- "file": "Finance-1.4.apk",
- "code": 5,
- "version": "1.4",
- "notes": "Desliza hacia abajo para recargar; también se refresca sola",
- "sha256": "9fd4d972aa68e35e864ece6fb56a39e4cdc7d360569946f57ddb8e9d5dc75dc1"
+ "file": "Finance-1.5.apk",
+ "code": 6,
+ "version": "1.5",
+ "notes": "Conectar Gmail con el botón de Google",
+ "sha256": "a1f54356bc908d0a5da8a1d7c899d94333e94135aaec076c43443235a169bbf4"
 }
