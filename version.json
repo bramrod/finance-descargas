@@ -1,7 +1,7 @@
 {
- "file": "Finance-1.9.apk",
- "code": 10,
- "version": "1.9",
- "notes": "Logos parejos y recarga visible",
- "sha256": "1a570e563645d27addd3359e6230d7c88f0fc48c39fe543f39c8e31358e795b2"
+ "file": "Finance-2.0.apk",
+ "code": 11,
+ "version": "2.0",
+ "notes": "Mes siempre visible y orden por fecha o monto",
+ "sha256": "c606e6a59ee5d1c13b0b808d7a382e7340749ebc794c5f8e2f1b9eccc3e048ad"
 }
