@@ -1,6 +1,6 @@
 {
- "code": 2,
- "version": "1.1",
- "notes": "Aviso de actualización",
- "sha256": "6777a007e8337b2757b7c366f3a9f6635fc905750b4f8363d25b96f10266d144"
+ "code": 3,
+ "version": "1.2",
+ "notes": "Muestra el número de versión en Ajustes",
+ "sha256": "0be3d9d90b6626c4494a02767717fda53f5fd27bcbf6d98e870abcd573e02245"
 }
